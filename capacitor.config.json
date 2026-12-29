@@ -1,0 +1,8 @@
+﻿{
+  "appId": "com.lpgstore.tracker",
+  "appName": "LPG Store Tracker",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

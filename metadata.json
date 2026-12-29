@@ -1,0 +1,6 @@
+{
+  "name": "LPG Store Tracker",
+  "description": "Offline-first mobile POS, inventory, multi-planta refill manager, Puhunan, and profit tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

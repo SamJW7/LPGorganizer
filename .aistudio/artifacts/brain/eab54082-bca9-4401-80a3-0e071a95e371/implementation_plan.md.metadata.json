@@ -1,0 +1,6 @@
+{
+  "summary":  "Implementation plan to add Total Amount on Hand strictly inside the Daily Ledger Financial Summary Card and fix Actual Net Profit everywhere (Daily Ledger, Reports KPIs, trend chart, What-If Calculator, and Print Summary) to exclude Planta Refills so tank Puhunan is never double-counted while subtracting General Store Expenses and Tax Payments.",
+  "updatedAt":  "2026-12-29T08:47:58.126835738Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
