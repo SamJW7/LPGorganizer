@@ -1,6 +1,6 @@
 ﻿{
   "appId": "com.lpgstore.tracker",
-  "appName": "LPG Store Tracker",
+  "appName": "LPG Organizer",
   "webDir": "dist",
   "server": {
     "androidScheme": "https"
