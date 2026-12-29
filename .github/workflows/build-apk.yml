@@ -36,13 +36,15 @@ jobs:
       - name: Build web bundle into dist/
         run: |
           npm run build
-          cp -rf public/* dist/
+          cp -rf public/* dist/ 2>/dev/null || true
 
       - name: Add Android platform & apply custom app icons
         run: |
           rm -rf android
           npx cap add android
-          if [ -d "app-icons/android/res" ]; then
+          if [ -d "app-icons/IconKitchen-Output/android/res" ]; then
+            cp -rf app-icons/IconKitchen-Output/android/res/* android/app/src/main/res/
+          elif [ -d "app-icons/android/res" ]; then
             cp -rf app-icons/android/res/* android/app/src/main/res/
           fi
 
