@@ -36,12 +36,15 @@ jobs:
       - name: Build web bundle into dist/
         run: |
           npm run build
-          cp -f public/app.js public/styles.css dist/
+          cp -rf public/* dist/
 
-      - name: Add Android platform
+      - name: Add Android platform & apply custom app icons
         run: |
           rm -rf android
           npx cap add android
+          if [ -d "app-icons/android/res" ]; then
+            cp -rf app-icons/android/res/* android/app/src/main/res/
+          fi
 
       - name: Sync web bundle and Capacitor plugins
         run: npx cap sync android
